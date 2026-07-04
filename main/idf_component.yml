@@ -1,0 +1,5 @@
+dependencies:
+  espressif/led_strip: ^3.0.0
+  garag/esp-idf-pn532: '*'
+  espressif/cjson: '*'
+  jef-sure/pn532: '*'
